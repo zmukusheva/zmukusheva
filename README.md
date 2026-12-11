@@ -1,6 +1,10 @@
-### Жибек Мукушева · Business Analyst · Астана
+### Жибек Мукушева · Business · Data · Financial Analyst · Астана
 
-Reporting Analyst в управленческой отчётности: P&L, ДДС, план-факт, сверка данных между Axapta, 1С и Google Sheets. Около 7 лет опыта в финтехе, девелопменте, строительстве, медицине и гостиничном бизнесе. Изучаю бизнес-анализ: требования, use case, BPMN, ER-модели.
+Около 7 лет в аналитике: финтех, девелопмент, строительство, медицина, ритейл и e-commerce.
+
+- **Финансовая аналитика:** управленческая отчётность P&L и ДДС, план-факт, сверка данных между 1С, MS Dynamics AX и Google Sheets.
+- **Аналитика данных:** SQL, Power BI, Python, дашборды и контроль качества данных.
+- **Бизнес-анализ:** требования, user stories, use case, BPMN, ER-модели.
 
 **Проекты**
 
@@ -9,6 +13,6 @@ Reporting Analyst в управленческой отчётности: P&L, Д�
 - SQL-анализ клиентов и транзакций
 - Анализ продаж на Python с учётом погоды
 
-**Инструменты:** SQL · Power BI · Excel · Python · 1С · Dynamics AX · Jira · Confluence · draw.io
+**Инструменты:** SQL · Power BI · Excel · Python · 1С · MS Dynamics AX · Jira · Confluence · draw.io
 
 **Связь:** [LinkedIn](https://www.linkedin.com/in/mzhibek)
