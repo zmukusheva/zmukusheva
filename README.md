@@ -8,11 +8,12 @@
 
 **Проекты**
 
-- Кейс бизнес-аналитика: требования к образовательной платформе
-- Дашборды Power BI: продажи и прибыльность, расходы компании
-- SQL-анализ клиентов и транзакций
-- Анализ продаж на Python с учётом погоды
+- [Сверка денежных потоков ERP ↔ 1С и разноска выписки по статьям ДДС](https://github.com/zmukusheva/cashflow-reconciliation) (Google Sheets, Apps Script, Python)
+- [Кейс бизнес-аналитика: требования к образовательной платформе](https://github.com/zmukusheva/education-platform-ba)
+- Дашборды Power BI: [продажи и прибыльность](https://github.com/zmukusheva/Sales-Analysis-PowerBI), [расходы компании](https://github.com/zmukusheva/techstart-expenses-analysis)
+- [SQL-анализ клиентов и транзакций](https://github.com/zmukusheva/customer-transactions-sql)
+- [Анализ продаж на Python с учётом погоды](https://github.com/zmukusheva/sales-weather-analysis)
 
-**Инструменты:** SQL · Power BI · Excel · Python · 1С · MS Dynamics AX · Jira · Confluence · draw.io
+**Инструменты:** SQL · Power BI · Excel · Google Sheets · Apps Script · Python · 1С · MS Dynamics AX · Jira · Confluence · draw.io
 
 **Связь:** [LinkedIn](https://www.linkedin.com/in/mzhibek)
